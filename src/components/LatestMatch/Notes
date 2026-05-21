@@ -1,0 +1,14 @@
+<li>
+        <h1>{competingTeam}</h1>
+        <p>{date}</p>
+        <p>{venue}</p>
+        <p>{result}</p>
+      </li>
+      <li>
+        <img
+          src={competingTeamLogo}
+          alt={competingTeam}
+          className="latest-match-container"
+        />
+      </li>
+      <li>{}</li>

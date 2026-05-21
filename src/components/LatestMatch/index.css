@@ -1,0 +1,44 @@
+* {
+  margin: 10px;
+}
+
+.latest-match-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 200px;
+  margin: 10px;
+  background-color: #0f172a;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+  list-style: none;
+  padding: 10px;
+  width: 80%;
+}
+
+.latest-match-image {
+  padding: 10px;
+  width: 200px;
+}
+
+.details-card {
+  width: 275px;
+}
+
+.team-name {
+  font-size: 28px;
+}
+
+.team-played-container {
+  text-align: right;
+}
+
+h1 {
+  font-size: 20px;
+  padding: 7px;
+}
+
+p {
+  font-size: 16px;
+  padding: 7px;
+}

@@ -1,0 +1,29 @@
+* {
+  margin: 0px;
+}
+
+.team-matches-container {
+  background-image: linear-gradient(#a4261d, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+}
+
+.team-banner-image {
+  width: 80%;
+  height: 300px;
+  margin: 10px;
+}
+
+.matchs-card-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 80%;
+  list-style: none;
+}

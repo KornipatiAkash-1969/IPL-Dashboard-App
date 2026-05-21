@@ -1,0 +1,43 @@
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.home-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Bree Serif';
+}
+
+.ipl-logo {
+  width: 100px;
+  margin: 10px;
+}
+
+.ipl-heading {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.teams-card-container {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 75%;
+}
