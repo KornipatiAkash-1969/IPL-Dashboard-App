@@ -12,8 +12,6 @@ const LatestMatch = props => {
     manOfTheMatch,
     firstInnings,
     secondInnings,
-    // eslint-disable-next-line
-    matchStatus,
   } = latestMatch
 
   return (

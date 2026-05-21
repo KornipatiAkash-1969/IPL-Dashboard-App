@@ -37,7 +37,7 @@ class Home extends Component {
     return (
       <div className="home-container">
         {isLoader ? (
-          <div testid="loader">
+          <div data-testid="loader">
             <Loader type="TailSpin" color="#ffffff" height={50} width={50} />
           </div>
         ) : (
